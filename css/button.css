@@ -1,0 +1,32 @@
+:root {
+ --primary: #1758b7;
+ --accent: #ffd52e;
+ --text: #1a1a1a;
+ --bg: #f6f8fb;
+}
+
+
+.btn {
+ background-color: var(--primary);
+ color: white;
+ padding: 12px 24px;
+ border-radius: 8px;
+ transition: background-color 0.3s ease, transform 0.3s ease;
+ 
+ }
+ 
+ .btn:hover {
+ background-color: #0b2a6b;
+ transform: translateY(-4px);
+ box-shadow:  0 8px 18px rgba(23, 88, 183, 0.25);
+ }
+ 
+ .btn:focus-visible {
+ outline: 3px solid var(--accent);
+ outline-offset: 2px;
+ }
+ 
+ .btn:active {
+ transform: translateY(0);
+ background-color: var(--primary);
+ }
